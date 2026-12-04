@@ -1,21 +1,21 @@
-a=0
-b=21
-x=[]
-while b>a:
-    x.append(a)
-    a+=1
-def summary_odd(numbers):
-    summary=0
-    for i in numbers:
-        if i%2 !=0:
-            summary+=i
-    return summary
-def summary_even(numbers):
-    summary=0
-    for i in numbers:
-        if i%2 ==0:
-            summary+=i
-    return summary
-summary_odd_=summary_odd(x)
-summary_even_=summary_even(x)
-print(f'{round(summary_odd_)} {round(summary_even_)}')
+start_of_list=0
+end_of_list=21
+list_of_x=[]
+while end_of_list>start_of_list:
+    list_of_x.append(start_of_list)
+    start_of_list+=1
+def to_sum_odd(numbers):
+    sum_odd=0
+    for number in numbers:
+        if number%2 !=0:
+            sum_odd+=number
+    return sum_odd
+def to_sum_even(numbers):
+    sum_even=0
+    for number in numbers:
+        if number%2==0:
+            sum_even+=number
+    return sum_even
+sum_odd_=to_sum_odd(list_of_x)
+sum_even_=to_sum_even(list_of_x)
+print(f'Сума парних: {round(sum_odd_)} \nСума непарних : {round(sum_odd_)}')
