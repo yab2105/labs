@@ -3,13 +3,20 @@ def is_even(number):
         return True
     elif number%2!=0:
         return False
-while True:
-    try:
-        number = int(input('Введіть число '))
-        break
-    except ValueError:
-        print('Введіть ціле число')
-if is_even(number):
-    print('Число парне')
-elif not is_even(number):
-    print('Число непарне')
+
+def main():
+    while True:
+        raw = input('Введіть число: ').strip()
+        digits = raw[1:] if raw.startswith(('+', '-')) else raw
+        if digits.isascii() and digits.isdigit():
+            number = int(raw)
+            break
+        else:
+            print('Введіть ціле число')
+    if is_even(number):
+        print('Число парне')
+    elif not is_even(number):
+        print('Число непарне')
+
+if __name__ == "__main__":
+    main()
